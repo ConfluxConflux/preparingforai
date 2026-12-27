@@ -44,13 +44,17 @@ h3{font-size:19px;font-weight:500;margin-bottom:6px}
 .res li{padding:11px 0}
 .res a{font-size:22px;line-height:1.25;display:inline-block}
 .res span{display:block;color:var(--soft);font-size:17px;font-style:italic;margin-top:2px}
-.group+.group{margin-top:28px}
 label{display:grid;grid-template-columns:20px minmax(0,1fr);gap:14px;padding:7px 0;cursor:pointer}
 input{appearance:none;width:20px;height:20px;margin:5px 0 0;border:1px solid var(--soft);border-radius:2px;background:#fff;cursor:pointer;display:grid;place-items:center}
 input:checked{background:var(--sea);border-color:var(--sea)}
 input:checked::after{content:"";width:5px;height:10px;border:solid #fff;border-width:0 2px 2px 0;transform:translateY(-1px) rotate(45deg)}
 input:checked+span{color:var(--soft)}
 .note{margin-top:18px;color:var(--soft)}
+/* .ai = written by Claude */
+.ai{outline:1px solid #b4b6b6;outline-offset:7px;border-radius:1px;width:fit-content}
+.res span.ai{outline-offset:3px;margin:7px 0 4px 3px}.res a.ai{outline-offset:3px;margin-left:3px}
+.group.ai{width:auto}.group+.group{margin-top:38px}.note.ai{margin-top:34px}
+.new.ai{margin-top:34px}
 footer{border-top:1px solid var(--line);padding-block:34px 60px;color:var(--soft);font-size:16px}
 footer p+p{margin-top:6px}
 @media(max-width:760px){
@@ -67,9 +71,9 @@ footer p+p{margin-top:6px}
 <img src="homer.jpg" alt="Watercolor of a storm breaking over a calm sea" width="1500" height="1053">
 <div class="wrap">
 <h1>Preparing for&nbsp;AI</h1>
-<p class="lede">AI might make the world very strange, very soon. Here’s what you can do.</p>
-<p class="new">This site reflects what I, Jacob, currently think are the best practices for reacting to the AI future.</p>
-<p class="new">New to this? Start with <a href="https://agi.fyi/">agi.fyi</a>, or read <a href="https://theaitalk.org/">what people working on AI are telling their families</a>.</p>
+<p class="lede ai">AI might make the world very strange, very soon. Here’s what you can do.</p>
+<p class="new">This site reflects what I, <a href="https://jacob.show">Jacob</a>, currently think are the best practices for reacting to the AI future.</p>
+<p class="new ai">New to this? Start with <a href="https://agi.fyi/">agi.fyi</a>, or read <a href="https://theaitalk.org/">what people working on AI are telling their families</a>.</p>
 </div></header>
 
 <div class="wrap top">
@@ -80,21 +84,22 @@ footer p+p{margin-top:6px}
 
 <main id="main"></main>
 
-<footer><div class="wrap">
+<footer><div class="wrap"><div class="ai">
+<p>Text outlined in gray was written by Claude.</p>
 <p>The three points are from Ihor Kendiukhov, <a href="https://www.lesswrong.com/posts/g7Ep3EtiSQtKgMjBb/the-spirit-of-winter-2022">The spirit of winter 2022</a>.</p>
 <p>Painting: Winslow Homer, <a href="https://www.artic.edu/artworks/16779">Breaking Storm, Coast of Maine</a>, 1894.</p>
 <p>Not medical, legal or financial advice.</p>
-</div></footer>
+</div></div></footer>
 
 <script>
 {
-// links: [url, title, byline]   lists: [heading, [[id, text], ...]]   Keep ids the same or people lose their ticks.
+// links: [url, title, byline]; a leading ~ means Claude wrote it (gray outline)   lists: [heading, [[id, text], ...]]   Keep ids the same or people lose their ticks.
 const S=[
 {id:'prepare',h:'<b>Prepare</b> for emergencies',
 links:[
 ['https://firstscattering.com/p/a-busy-persons-guide-to-disaster','A Busy Person’s Guide to Disaster Preparation','Jason Hausenloy, November 2026'],
 ['https://richardren.substack.com/p/basic-measures-to-prepare-yourself','Basic measures to prepare yourself against cyberattacks','Richard Ren, Lachlan Carroll and Yury Orlovskiy, August 2026'],
-['https://x.com/stuhlmueller/status/2110048778942284149','Basic prep for attacks on power, banks, internet and water','Andreas Stuhlmüller, October 2026']],
+['https://x.com/stuhlmueller/status/2110048778942284149','~Basic prep for attacks on power, banks, internet and water','Andreas Stuhlmüller, October 2026']],
 lists:[
 ['Today, free',[
 ['codeword','Pick a family code word, in case of voice-clone scams'],
@@ -118,7 +123,7 @@ lists:[
 ['meet','Agree on where to meet if phones are down']]]]},
 {id:'plan',h:'<b>Plan</b> for an unpredictable long-term',
 links:[
-['https://planforai.org/','Plan for AI','Career guide by Sneha Revanur, Encode, January 2026'],
+['https://planforai.org/','Plan for AI','~Career guide by Sneha Revanur, Encode, January 2026'],
 ['https://www.lesswrong.com/posts/DHvymwaGXHwwrwZQP/eleven-practical-ways-to-prepare-for-agi','Eleven Practical Ways to Prepare for AGI','John-Clark Levin'],
 ['https://benjamintodd.org/p/how-can-an-ordinary-person-prepare','How can an ordinary person prepare for AGI?','Benjamin Todd']],
 lists:[
@@ -131,10 +136,10 @@ lists:[
 note:'Don’t quit your job or cash out your retirement over this.'},
 {id:'protest',h:'<b>Protest</b> for a coordinated AI pause',
 links:[
-['https://callcongress.ai','callcongress.ai','Finds your representatives and gives you a script'],
-['https://callcalifornia.ai','callcalifornia.ai','The same, for California’s legislature'],
+['https://callcongress.ai','callcongress.ai','~Finds your representatives and gives you a script'],
+['https://callcalifornia.ai','callcalifornia.ai','~The same, for California’s legislature'],
 ['https://marchtofreeze.ai/','March to Freeze AI','San Francisco and London, March 13, 2027'],
-['https://ai-protests.com/','AI Protest Tracker','Other protests'],
+['https://ai-protests.com/','AI Protest Tracker','~Other protests'],
 ['https://donotaccept.ai/','Do not accept','Machine Intelligence Research Institute']],
 lists:[
 ['This month',[
@@ -145,9 +150,10 @@ lists:[
 ['march','Go to a march, and bring someone'],
 ['meeting','Ask for a meeting at your representative’s local office']]]]}
 ];
+const ai=t=>t[0]==='~'?` class="ai">${t.slice(1)}`:`>${t}`;
 const KEY='preparingforai-v1',main=document.getElementById('main');
 let done={};try{done=JSON.parse(localStorage.getItem(KEY))||{}}catch{}
-main.innerHTML=S.map(s=>`<section id="${s.id}"><div class="wrap"><h2>${s.h}</h2><div class="cols"><ul class="res">${s.links.map(([u,t,d])=>`<li><a href="${u}">${t}</a><span>${d}</span></li>`).join('')}</ul><div>${s.lists.map(([h,items])=>`<div class="group"><h3>${h}</h3>${items.map(([id,t])=>`<label><input type="checkbox" id="c-${id}"${done[id]?' checked':''}><span>${t}</span></label>`).join('')}</div>`).join('')}${s.note?`<p class="note">${s.note}</p>`:''}</div></div></div></section>`).join('');
+main.innerHTML=S.map(s=>`<section id="${s.id}"><div class="wrap"><h2>${s.h}</h2><div class="cols"><ul class="res">${s.links.map(([u,t,d])=>`<li><a href="${u}"${ai(t)}</a><span${ai(d)}</span></li>`).join('')}</ul><div>${s.lists.map(([h,items])=>`<div class="group ai"><h3>${h}</h3>${items.map(([id,t])=>`<label><input type="checkbox" id="c-${id}"${done[id]?' checked':''}><span>${t}</span></label>`).join('')}</div>`).join('')}${s.note?`<p class="note ai">${s.note}</p>`:''}</div></div></div></section>`).join('');
 main.addEventListener('change',e=>{const id=e.target.id.slice(2);if(e.target.checked)done[id]=1;else delete done[id];try{localStorage.setItem(KEY,JSON.stringify(done))}catch{}});
 if(location.hash)document.getElementById(location.hash.slice(1))?.scrollIntoView();
 }
