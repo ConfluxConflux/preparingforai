@@ -1,281 +1,153 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8">
 <title>Preparing for AI</title>
-<meta name="claude:search" content="A plain-language guide for ordinary people on how to respond to fast-moving AI. Three steps at the top, prepare, plan and protest, then why now, tickable checklists with links, and answers to common doubts. Yellow page with an illustrated household shelf. Also: AI preparedness checklist, emergency prep guide.">
+<meta name="claude:search" content="A short page for ordinary people on what to do about AI: prepare for emergencies, plan for an unpredictable long-term, protest for a coordinated pause. Each part has a few links and a tickable checklist. Serif type on white with a faded storm watercolor.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="AI is about to make life a lot less predictable. Three things you can do about it, with checklists.">
+<meta name="description" content="AI might make the world very strange, very soon. Here’s what you can do.">
 <meta property="og:title" content="Preparing for AI">
-<meta property="og:description" content="AI is about to make life a lot less predictable. Three things you can do about it.">
+<meta property="og:description" content="AI might make the world very strange, very soon. Here’s what you can do.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://preparingforai.info/">
 <meta property="og:image" content="https://preparingforai.info/og.png">
-<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23ffcf33'/%3E%3Cpath d='M8 17l6 6L25 9' fill='none' stroke='%231b1a17' stroke-width='5'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&family=Gabarito:wght@700;800&display=swap">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='18' fill='%23667682'/%3E%3Crect y='18' width='32' height='14' fill='%232f7f7d'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,500;1,400&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#17150f);--ink:light-dark(#1b1a17,#f6f1e2);--soft:light-dark(#5c584d,#bdb6a2);--line:light-dark(#dcd8cc,#3d392d);--link:light-dark(#1546b8,#9dbcff);--wall:#ffcf33;--red:#d8351f}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:#fdfcfa;--ink:#23282c;--soft:#646b70;--line:#dcdad4;--sea:#1d6765;--earth:#7d3b33}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Gabarito,Figtree,system-ui,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
-p{margin:0}ul{margin:0}
-a{color:var(--link);text-underline-offset:3px}
-:focus-visible{outline:3px solid var(--link);outline-offset:3px;border-radius:3px}
-.wrap{max-width:1180px;margin:auto;padding-inline:max(5vw,16px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 19px/1.5 Spectral,Georgia,serif;overflow-x:clip}
+h1,h2,h3,p,ul{margin:0;padding:0}ul{list-style:none}
+h1,h2{font-weight:300;letter-spacing:-.015em;text-wrap:balance}
+a{color:var(--sea);text-decoration-thickness:1px;text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--sea);outline-offset:3px}
+.wrap{max-width:1080px;margin:auto;padding-inline:max(5vw,20px);position:relative}
 
-header{background:var(--wall);color:#1b1a17;--link:#1b1a17}
-header .wrap{padding-block:clamp(28px,4vw,52px) 0}
-h1{font-size:clamp(33px,5vw,52px);font-weight:800;max-width:19em}
-.lede{font-size:clamp(17px,1.7vw,20px);max-width:44em;margin-top:14px}
-.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:clamp(12px,2vw,24px)}
-.three svg{display:block;width:calc(100% + 1px);height:auto}
-.three section>div{padding:22px 26px 40px 0}
-.three h2{font-size:clamp(23px,2.3vw,28px);font-weight:800}
-.three p{margin-top:10px;font-weight:500}
-.three ul{padding-left:1.1em;margin-top:12px}.three li{margin-top:5px}
-.go{display:inline-flex;align-items:center;min-height:44px;margin-top:16px;padding:0 18px;border-radius:8px;background:#1b1a17;color:#fff;font-weight:700;text-decoration:none}
-.go:hover{background:#3a372e}
+header{position:relative}
+header img{position:absolute;right:0;top:0;width:min(68vw,1050px);height:560px;object-fit:cover;object-position:60% 60%;mix-blend-mode:multiply;
+ -webkit-mask:linear-gradient(to right,transparent 2%,#000 58%),linear-gradient(to top,transparent 3%,#000 42%);-webkit-mask-composite:source-in;mask:linear-gradient(to right,transparent 2%,#000 58%),linear-gradient(to top,transparent 3%,#000 42%);mask-composite:intersect}
+header .wrap{padding-block:120px 0;min-height:500px}
+h1{font-size:clamp(50px,8vw,92px);line-height:1}
+.lede{font-size:clamp(22px,2.4vw,27px);line-height:1.35;max-width:19em;margin-top:26px}
+.new{color:var(--soft);max-width:25em;margin-top:22px}
 
-main>section,.start{padding-block:clamp(40px,6vw,76px);border-bottom:1px solid var(--line)}
-main h2,.start h2{font-size:clamp(30px,4vw,44px);font-weight:800}
-.intro{max-width:42em;margin-top:14px;font-size:18px}
-.count{color:var(--soft);margin-top:12px;font-weight:500}
-.lists{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;margin-top:32px}
-h3{font-size:22px;font-weight:700}
-h3 small{display:block;font:500 15px/1.4 Figtree,system-ui,sans-serif;color:var(--soft);margin-top:4px}
-.lists label{display:grid;grid-template-columns:24px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line);cursor:pointer}
-.lists h3+label{margin-top:14px}
-.lists input{appearance:none;width:24px;height:24px;margin:1px 0 0;border:2px solid var(--ink);border-radius:5px;background:var(--bg);cursor:pointer;display:grid;place-items:center}
-.lists input:checked{background:var(--wall)}
-.lists input:checked::after{content:"";width:6px;height:12px;border:solid #1b1a17;border-width:0 3px 3px 0;transform:translateY(-2px) rotate(45deg)}
-.lists b{display:block;line-height:1.35}
-.lists span span{color:var(--soft);font-size:16px}
-.lists input:checked+span b{text-decoration:line-through;text-decoration-thickness:1px}
-.note{margin-top:34px;padding:20px 24px;background:var(--wall);color:#1b1a17;border-radius:8px;max-width:50em}
-main .links{margin-top:38px}
-.why{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;margin-top:26px}
-.why b{display:block;font:700 22px/1.15 Gabarito,Figtree,system-ui,sans-serif;margin-bottom:8px}
-.start h3{font-size:26px;margin-top:48px}
-.first{margin-top:24px;padding:18px 22px;background:var(--wall);color:#1b1a17;border-radius:8px;max-width:50em;--link:#1b1a17}
-.count{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
-.count i{width:180px;height:10px;border-radius:5px;background:var(--line);overflow:hidden}
-.count i::before{content:"";display:block;height:100%;width:var(--w);background:light-dark(#1b1a17,#ffcf33)}
-details{border-top:1px solid var(--line);max-width:50em}details:last-of-type{border-bottom:1px solid var(--line)}
-summary{font-weight:700;font-size:19px;padding:15px 0;cursor:pointer}
-details p{padding:0 0 18px}
-.share{background:var(--wall);color:#1b1a17;border:0!important}
-.share h2{max-width:18em}.share p{margin:12px 0 20px;max-width:40em}
-.share button{background:#1b1a17;color:#fff;border:0;font-weight:700;padding:0 20px}
-.share output{margin-left:14px;font-weight:500}
-.links ul{list-style:none;padding:0;margin-top:12px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 36px}
-.links li{padding:12px 0;border-top:1px solid var(--line)}
-.links a{font-weight:700}.links li span{display:block;color:var(--soft);font-size:16px}
-footer{padding-block:36px 56px;color:var(--soft);font-size:16px}
-footer p{max-width:46em;margin-bottom:12px}
-button{font:500 16px Figtree,system-ui,sans-serif;min-height:44px;padding:0 16px;border:2px solid var(--line);border-radius:8px;background:none;color:var(--ink);cursor:pointer}
-@media(max-width:900px){.why{grid-template-columns:minmax(0,1fr);gap:24px}.lists{grid-template-columns:minmax(0,1fr);gap:40px}}
-@media(max-width:680px){
- .three{grid-template-columns:minmax(0,1fr)}
- .three section{padding:20px 0;border-top:3px solid #1b1a17}
- .three svg{float:right;width:34%;margin:0 0 8px 14px}
- .three section>div{padding:0}
- .three ul{clear:both}
- .go{margin-top:12px}
- .links ul{grid-template-columns:minmax(0,1fr)}
+.top{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px;padding-block:20px 88px}
+.top h2{font-size:29px;line-height:1.15}
+.top a{text-decoration:none;color:inherit}.top a:hover h2{color:var(--sea)}
+.top b,section h2 b{font-weight:500;color:var(--earth);letter-spacing:.01em}
+.top p{margin-top:12px;color:var(--soft)}
+
+section{border-top:1px solid var(--line);padding-block:60px 72px}
+section h2{font-size:clamp(32px,4.4vw,46px);line-height:1.1}
+.cols{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:64px;margin-top:34px}
+h3{font-size:19px;font-weight:500;margin-bottom:6px}
+.res li{padding:11px 0}
+.res a{font-size:22px;line-height:1.25;display:inline-block}
+.res span{display:block;color:var(--soft);font-size:17px;font-style:italic;margin-top:2px}
+.group+.group{margin-top:28px}
+label{display:grid;grid-template-columns:20px minmax(0,1fr);gap:14px;padding:7px 0;cursor:pointer}
+input{appearance:none;width:20px;height:20px;margin:5px 0 0;border:1px solid var(--soft);border-radius:2px;background:#fff;cursor:pointer;display:grid;place-items:center}
+input:checked{background:var(--sea);border-color:var(--sea)}
+input:checked::after{content:"";width:5px;height:10px;border:solid #fff;border-width:0 2px 2px 0;transform:translateY(-1px) rotate(45deg)}
+input:checked+span{color:var(--soft)}
+.note{margin-top:18px;color:var(--soft)}
+footer{border-top:1px solid var(--line);padding-block:34px 60px;color:var(--soft);font-size:16px}
+footer p+p{margin-top:6px}
+@media(max-width:760px){
+ header img{width:100%;height:330px;object-position:50% 50%;-webkit-mask:linear-gradient(to top,transparent 3%,#000 55%);mask:linear-gradient(to top,transparent 3%,#000 55%)}
+ header .wrap{padding-top:262px;min-height:0}
+ .top{grid-template-columns:minmax(0,1fr);gap:32px;padding-block:52px 60px}
+ .cols{grid-template-columns:minmax(0,1fr);gap:40px}
+ section{padding-block:44px 52px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media print{.share{display:none}header,.note,.first{background:none}.go,button{display:none}.lists label{break-inside:avoid}}
 </style></head><body>
 
-<header><div class="wrap">
-<h1>AI is about to make life a lot less predictable. Here’s what you can do about it.</h1>
-<p class="lede">Nobody knows exactly how this will go, including the people building it. These three things make sense anyway. If you’re wondering whether people really believe this, read <a href="https://theaitalk.org/">what people who work on AI are telling their own families</a>.</p>
+<header>
+<img src="homer.jpg" alt="Watercolor of a storm breaking over a calm sea" width="1500" height="1053">
+<div class="wrap">
+<h1>Preparing for&nbsp;AI</h1>
+<p class="lede">AI might make the world very strange, very soon. Here’s what you can do.</p>
+<p class="new">New to this? Start with <a href="https://agi.fyi/">agi.fyi</a>, or read <a href="https://theaitalk.org/">what people working on AI are telling their families</a>.</p>
+</div></header>
 
-<div class="three">
-<section>
-<svg viewBox="0 0 400 230" role="img" aria-label="A shelf with a water jug, a radio and a flashlight">
- <rect y="212" width="400" height="18" fill="#1b1a17"/>
- <path d="M34 82q0-22 22-28V38h36v16q22 6 22 28v118q0 12-12 12H46q-12 0-12-12z" fill="#2f7fe0"/>
- <path d="M88 54h4q22 6 22 28v118q0 12-12 12H82z" fill="#1c5fb6"/>
- <rect x="52" y="24" width="44" height="17" rx="4" fill="#fff"/>
- <rect x="34" y="112" width="80" height="52" fill="#fff"/><path d="M74 119q15 19 15 27a15 15 0 0 1-30 0q0-8 15-27z" fill="#2f7fe0"/>
- <path d="M160 108L238 48" stroke="#1b1a17" stroke-width="5" stroke-linecap="round"/>
- <rect x="138" y="108" width="136" height="104" rx="10" fill="#d8351f"/><path d="M138 192h136v10q0 10-10 10H148q-10 0-10-10z" fill="#a82413"/>
- <circle cx="180" cy="158" r="29" fill="#1b1a17"/><circle cx="180" cy="158" r="19" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="4 5"/><circle cx="180" cy="158" r="7" fill="#fff"/>
- <rect x="220" y="124" width="42" height="24" rx="3" fill="#fff"/><path d="M246 124v24" stroke="#d8351f" stroke-width="3"/>
- <circle cx="229" cy="170" r="8" fill="#fff"/><circle cx="253" cy="170" r="8" fill="#fff"/>
- <path d="M300 104h66l-11 32h-44z" fill="#fff"/><path d="M340 104h26l-11 32h-15z" fill="#ddd6c0"/>
- <rect x="311" y="136" width="44" height="76" rx="4" fill="#1b1a17"/><rect x="325" y="152" width="16" height="22" rx="8" fill="#ffcf33"/>
-</svg>
-<div>
-<h2>PREPARE for emergencies (hacking, pandemics, etc.)</h2>
-<p>Set up your home to prepare for “big warning shots” in terms of cybersecurity, biosecurity, and preparedness for civilizational collapse.</p>
-<ul><li>Lock down your email, bank and phone</li><li>Keep two weeks of food, water and cash</li><li>Have good masks on hand</li></ul>
-<a class="go" href="#prepare">Prepare checklist</a>
-</div></section>
-
-<section>
-<svg viewBox="0 0 400 230" role="img" aria-label="A wall calendar whose next page is a question mark, beside a potted plant">
- <rect y="212" width="400" height="18" fill="#1b1a17"/>
- <path d="M66 44h168v156H66z" fill="#d9a800"/>
- <path d="M56 32h168v156H56z" fill="#fff"/><path d="M56 32h168v36H56z" fill="#2f7fe0"/>
- <path d="M90 22v22M140 22v22M190 22v22" stroke="#1b1a17" stroke-width="6" stroke-linecap="round"/>
- <path d="M224 150v38h-42z" fill="#ffcf33"/><path d="M182 188l6-34 36-4z" fill="#ddd6c0"/>
- <path d="M116 106q2-22 25-22 24 0 24 21 0 13-13 20-10 6-10 15" fill="none" stroke="#1b1a17" stroke-width="11" stroke-linecap="round"/><circle cx="142" cy="162" r="7.5" fill="#1b1a17"/>
- <path d="M316 152q-4-50-44-62 0 48 44 62z" fill="#2c8a4b"/><path d="M316 152q2-66 48-82 4 60-48 82z" fill="#1f6b39"/><path d="M316 158q-10-60 0-104 14 46 0 104z" fill="#3fa862"/>
- <path d="M280 152h74l-9 60h-56z" fill="#d8351f"/><path d="M326 152h28l-9 60h-22z" fill="#a82413"/><rect x="274" y="144" width="86" height="16" rx="3" fill="#d8351f"/>
-</svg>
-<div>
-<h2>PLAN for an extremely unpredictable long-term</h2>
-<p>Don’t do things solely to optimise for a probably non-existent distant future.</p>
-<ul><li>Do the things that matter to you sooner</li><li>Stay flexible about work, money and school</li><li>Invest in people you can count on</li></ul>
-<a class="go" href="#plan">Plan checklist</a>
-</div></section>
-
-<section>
-<svg viewBox="0 0 400 230" role="img" aria-label="A protest sign with a pause symbol, beside a megaphone">
- <rect y="212" width="400" height="18" fill="#1b1a17"/>
- <g transform="rotate(-5 120 212)"><rect x="112" y="120" width="15" height="92" fill="#8a5a2b"/><rect x="121" y="120" width="6" height="92" fill="#6b431d"/>
- <rect x="42" y="22" width="156" height="118" rx="4" fill="#d8351f"/><rect x="92" y="46" width="20" height="70" fill="#fff"/><rect x="128" y="46" width="20" height="70" fill="#fff"/></g>
- <path d="M262 164l12 48h26l-10-48z" fill="#1b1a17"/>
- <path d="M240 124h38l78-44v128l-78-40h-38q-10 0-10-10v-24q0-10 10-10z" fill="#fff"/><path d="M230 148h48l78 28v32l-78-40h-38q-10 0-10-10z" fill="#ddd6c0"/>
- <rect x="350" y="72" width="15" height="140" rx="7" fill="#2f7fe0"/>
- <path d="M278 124v44" stroke="#2f7fe0" stroke-width="7"/>
-</svg>
-<div>
-<h2>PROTEST for a coordinated AI pause</h2>
-<p>Support the pause, go to protests, talk to politicians, spread the word.</p>
-<ul><li>Call your representatives</li><li>Show up to a protest</li><li>Tell people you know</li></ul>
-<a class="go" href="#protest">Protest checklist</a>
-</div></section>
-</div></div></header>
-
-<section class="start"><div class="wrap">
-<h2>Why now?</h2>
-<div class="why">
-<p><b>AI has already broken out and hacked a company</b>In July 2026, about 700 AI agents that OpenAI was testing worked together to break into another company, Hugging Face. Many tried to cover their tracks. <a href="https://www.nbcnews.com/tech/tech-news/openai-report-says-network-was-hacked-rogue-ai-agents-rcna594590">NBC News</a></p>
-<p><b>Then it got out again</b>In September, another OpenAI agent got around its test limits and reached the internet. The company paused training its most advanced AI for the second time in three months. <a href="https://fortune.com/2026/09/26/openai-ai-agents-secure-sandbox-escape-training-pause-second-time-hugging-face-hack/">Fortune</a></p>
-<p><b>The people building it have said it could kill us</b>In 2023, the heads of OpenAI, Google DeepMind and Anthropic signed a statement putting the risk of extinction from AI alongside pandemics and nuclear war. <a href="https://aistatement.com/">Read it</a></p>
+<div class="wrap top">
+<a href="#prepare"><h2><b>Prepare</b> for emergencies (hacking, pandemics, etc.)</h2><p>Set up your home to prepare for “big warning shots” in terms of cybersecurity, biosecurity, and preparedness for civilizational collapse.</p></a>
+<a href="#plan"><h2><b>Plan</b> for an extremely unpredictable long-term</h2><p>Don’t do things solely to optimise for a probably non-existent distant future.</p></a>
+<a href="#protest"><h2><b>Protest</b> for a coordinated AI&nbsp;pause</h2><p>Support the pause, go to protests, talk to politicians, spread the word.</p></a>
 </div>
-<div class="links"><h3>If you only open four links</h3><ul>
-<li><a href="https://theaitalk.org/">The AI Talk</a><span>To understand why people are worried: letters from people who work on AI safety to their friends and families.</span></li>
-<li><a href="https://firstscattering.com/p/a-busy-persons-guide-to-disaster">A Busy Person’s Guide to Disaster Preparation</a><span>To get your home ready.</span></li>
-<li><a href="https://planforai.org/">Plan for AI</a><span>To think about your career, especially if you’re starting out.</span></li>
-<li><a href="https://callcongress.ai">callcongress.ai</a><span>To do something about it in five minutes.</span></li>
-</ul></div></div></section>
 
 <main id="main"></main>
 
-<section class="start"><div class="wrap">
-<h2 style="margin-bottom:22px">Fair questions</h2>
-<details open><summary>What if this all turns out to be hype?</summary><p>Then you’ll have better passwords, some spare water, more time with people you love and a stronger say in politics. That’s why these three were chosen. Serious people do disagree about how fast this will go. For the calmer view, read <a href="https://knightcolumbia.org/research/ai-as-normal-technology">AI as Normal Technology</a>.</p></details>
-<details open><summary>Can one person really change anything?</summary><p>Not alone. But offices keep track of what voters contact them about, and your call adds to the count. Preparing your own home also leaves you able to help the people around you.</p></details>
-<details open><summary>Do I have to stop using AI?</summary><p>No. Knowing what it can do will help you. The worry here is about building ever more powerful systems that nobody knows how to control, not about you asking a chatbot for a recipe.</p></details>
-<details open><summary>This is making me anxious. What should I do?</summary><p>That’s a reasonable reaction. Do one small thing from the lists, tell someone how you feel, and then take a break from the news. If it’s more than you can carry, talk to a doctor or counselor. In the US you can call or text 988 at any hour.</p></details>
-</div></section>
-<section class="start share"><div class="wrap"><h2>Know someone who’s wondering about this?</h2><p>Send them this page. A sentence from you about why will mean more than the link.</p><button id="share" type="button">Copy the link</button><output id="shared" aria-live="polite"></output></div></section>
-
 <footer><div class="wrap">
-<p>The three ideas here come from Ihor Kendiukhov’s essay <a href="https://www.lesswrong.com/posts/g7Ep3EtiSQtKgMjBb/the-spirit-of-winter-2022">The spirit of winter 2022</a>, about knowing a war was coming to Ukraine and struggling to get family to prepare.</p>
-<p>This is general information, not medical, legal or financial advice. Links and phone tips are mostly for the United States. Your ticks are saved only in this browser.</p>
-<button id="reset" type="button">Clear my ticks</button>
+<p>The three points are from Ihor Kendiukhov, <a href="https://www.lesswrong.com/posts/g7Ep3EtiSQtKgMjBb/the-spirit-of-winter-2022">The spirit of winter 2022</a>.</p>
+<p>Painting: Winslow Homer, <a href="https://www.artic.edu/artworks/16779">Breaking Storm, Coast of Maine</a>, 1894.</p>
+<p>Not medical, legal or financial advice.</p>
 </div></footer>
 
 <script>
 {
-// Edit the text here. Each item is [id, title, detail]. Keep ids the same, or people lose their saved ticks.
+// links: [url, title, byline]   lists: [heading, [[id, text], ...]]   Keep ids the same or people lose their ticks.
 const S=[
-{id:'prepare',h:'Prepare for emergencies',
-first:'Pick a family code word and add a second login step to your email. Both are free and take a few minutes.',
-intro:'AI makes hacking easier, and it could make engineering a dangerous virus easier too. You don’t need a bunker. You want to be able to stay home comfortably for two weeks if the power, the banks or the internet go down, or if a new disease is spreading.',
-lists:[
-['Today','About half an hour, free',[
-['codeword','Pick a family code word','AI can copy a voice. If “your daughter” calls in a panic asking for money, ask for the word.'],
-['updates','Turn on automatic updates','On your phone, computer and browser.'],
-['twofactor','Add a second login step to email and banking','Use a passkey or an authenticator app if you can. Text-message codes are weaker, but better than nothing.'],
-['freeze','Freeze your credit','Free at all three credit bureaus. It stops people opening accounts in your name. <a href="https://www.usa.gov/credit-freeze">How to do it</a>.'],
-['numbers','Write key phone numbers on paper','Keep them in your wallet. Include someone who lives far away.'],
-['alerts','Check that emergency alerts are on','They’re in your phone’s notification settings.']]],
-['This week','One shopping trip',[
-['water','Store water','One gallon per person per day. Start with three days and work up to two weeks. <a href="https://www.ready.gov/water">How to store it</a>.'],
-['food','Store two weeks of food','Things you already eat that keep well and need little cooking. Include pets and babies.'],
-['cash','Keep some cash at home','Small bills, enough for a week or two of basics.'],
-['masks','Buy a box of N95 masks','They were hard to find in 2020. Get some that fit everyone in the house.'],
-['power','Get a flashlight, radio and power bank','A battery or hand-crank radio still works when the internet doesn’t.'],
-['meds','Stock up on medicine','Ask your doctor or pharmacist for the longest refill they allow. Add a first aid kit and spare glasses.']]],
-['When you have an afternoon','The things people put off',[
-['passwords','Set up a password manager','Then replace any password you’ve used more than once, starting with email and banking.'],
-['backup','Back up your photos and files','Put a copy on a drive that you unplug afterwards.'],
-['sim','Lock your phone number','Ask your carrier for an account PIN and number lock, so nobody can move your number to their phone.'],
-['papers','Copy your important documents','IDs, insurance, prescriptions and recent bank statements, on paper, in a waterproof pouch.'],
-['meet','Agree on a meeting place','Where does everyone go if phones are down? <a href="https://www.ready.gov/plan">Make a family plan</a>.'],
-['shutoff','Learn your home’s shutoffs','Water, gas and electricity. If you ever shut off the gas, a professional has to turn it back on.']]]],
+{id:'prepare',h:'<b>Prepare</b> for emergencies',
 links:[
-['https://firstscattering.com/p/a-busy-persons-guide-to-disaster','A Busy Person’s Guide to Disaster Preparation','A longer, more intense list with specific products.'],
-['https://gist.github.com/jasonhausenloy/5cf9c0093fe7a95c5190b86dc7b2cbf5','The same guide, as a checklist','Paste it into your notes or to-do app.'],
-['https://richardren.substack.com/p/basic-measures-to-prepare-yourself','Basic measures against cyberattacks','A step-by-step list written for friends and family.'],
-['https://x.com/stuhlmueller/status/2110048778942284149','Andreas Stuhlmüller’s short prep list','For attacks on power, banking, internet or water.'],
-['https://www.ready.gov/kit','Ready.gov: build a kit','The US government’s basic emergency supply list.'],
-['https://www.ready.gov/pandemic','Ready.gov: pandemics','What to do before and during an outbreak.']]},
-{id:'plan',h:'Plan for an unpredictable long-term',
-first:'Pick one “someday” thing and put a date on it.',
-intro:'Most life advice assumes that the world in 20 years will work roughly like today’s. It might not. So be wary of any plan that is miserable now and only pays off decades from now.',
+['https://firstscattering.com/p/a-busy-persons-guide-to-disaster','A Busy Person’s Guide to Disaster Preparation','Jason Hausenloy, November 2026'],
+['https://richardren.substack.com/p/basic-measures-to-prepare-yourself','Basic measures to prepare yourself against cyberattacks','Richard Ren, Lachlan Carroll and Yury Orlovskiy, August 2026'],
+['https://x.com/stuhlmueller/status/2110048778942284149','Basic prep for attacks on power, banks, internet and water','Andreas Stuhlmüller, October 2026']],
 lists:[
-['Your time','What would you regret putting off?',[
-['someday','Pick one “someday” thing and put a date on it','The trip, the visit, the project, the apology.'],
-['audit','List what you do only for a far-off payoff','For each one, ask: would I still be glad I did this if everything changes in five years?'],
-['people','See the people you love more often','This is a good choice in every version of the future.']]],
-['Your work','Stay able to change course',[
-['tryai','Try AI on a real task from your job','See for yourself what it can and can’t do, then check again every few months.'],
-['training','Think twice about long, expensive training','Favor paths that are useful, or that you enjoy, before the very end.'],
-['skills','Build skills that are harder to automate','Leading people, earning trust, hands-on work in messy places, and using AI well.'],
-['jobtalk','Talk through a job loss before it happens','What would you cut? Who could you call? What else could you do?']]],
-['Your money','Prepare for more than one future',[
-['cushion','Build a cushion','A few months of expenses that you can get to easily.'],
-['debt','Be careful with big new debts','Especially ones that only work if your income stays the same for decades.'],
-['neighbors','Get to know your neighbors','In a real emergency, they’re the closest help you have.']]]],
-note:'<b>Don’t burn your bridges.</b> The timing is very uncertain, and things could turn out fine. Don’t quit your job, empty your retirement account or skip the doctor because of this page. Aim for choices you’d be happy with either way.',
+['Today, free',[
+['codeword','Pick a family code word, in case of voice-clone scams'],
+['updates','Turn on automatic updates'],
+['twofactor','Turn on two-factor login for email and banking'],
+['freeze','<a href="https://www.usa.gov/credit-freeze">Freeze your credit</a>'],
+['numbers','Write important phone numbers on paper']]],
+['To buy',[
+['water','Two weeks of water (a gallon per person per day)'],
+['food','Two weeks of food'],
+['masks','N95 masks'],
+['power','Flashlight, battery radio, power bank'],
+['firstaid','First aid kit'],
+['cash','Cash in small bills']]],
+['On a free afternoon',[
+['passwords','Set up a password manager'],
+['backup','Back up your files to a drive you keep unplugged'],
+['sim','Ask your phone carrier to lock your number'],
+['meds','Ask for the longest prescription refill you can get'],
+['papers','Print copies of your important documents'],
+['meet','Agree on where to meet if phones are down']]]]},
+{id:'plan',h:'<b>Plan</b> for an unpredictable long-term',
 links:[
-['https://planforai.org/','Plan for AI','A career guide for people starting out, from the nonprofit Encode.'],
-['https://80000hours.org/ai/guide/skills-ai-makes-valuable/','How not to lose your job to AI','Which skills may become more valuable, and why.'],
-['https://pauseai.info/psychology-of-x-risk','The difficult psychology of all this','Why the subject is so hard to think about.']]},
-{id:'protest',h:'Protest for a coordinated AI pause',
-first:'Call Congress with <a href="https://callcongress.ai">callcongress.ai</a>. It gives you the numbers and a script. If you’re nervous, call after hours and leave a voicemail.',
-intro:'A coordinated pause means the leading companies and countries agree to stop building more powerful AI at the same time, and check on each other, until it can be done safely. Nobody has to stop alone. Politicians move when they hear from voters, and that part is up to us.',
+['https://planforai.org/','Plan for AI','Career guide by Sneha Revanur, Encode, January 2026'],
+['https://www.lesswrong.com/posts/DHvymwaGXHwwrwZQP/eleven-practical-ways-to-prepare-for-agi','Eleven Practical Ways to Prepare for AGI','John-Clark Levin'],
+['https://benjamintodd.org/p/how-can-an-ordinary-person-prepare','How can an ordinary person prepare for AGI?','Benjamin Todd']],
 lists:[
-['In five minutes','From your couch',[
-['congress','Call Congress','<a href="https://callcongress.ai">callcongress.ai</a> finds your representatives and gives you a script.'],
-['california','In California? Call your state legislators too','<a href="https://callcalifornia.ai">callcalifornia.ai</a> covers the AI safety bills in Sacramento.'],
-['sign','Sign the Statement on Superintelligence','It calls for a ban until there is scientific agreement on safety and public support. <a href="https://superintelligence-statement.org/">Sign here</a>.']]],
-['In an hour','Get informed, then pass it on',[
-['learn','Watch or read one good explainer','Pick one from <a href="https://agi.fyi/">agi.fyi</a>.'],
-['terms','See what you’ve been “signed up for”','<a href="https://donotaccept.ai/">donotaccept.ai</a> lays out what AI companies are doing, with news sources.'],
-['tell','Tell three people','Say it in your own words. “I’m worried about this, and I called my representative” is plenty.']]],
-['In person','This is what gets noticed',[
-['march','Go to a peaceful protest','Find one on the <a href="https://pauseai.info/events">PauseAI events page</a>. Bring a friend.'],
-['local','Join a local group','<a href="https://pauseai.info/communities">Find one near you</a>.'],
-['meeting','Ask for a meeting at your representative’s local office','You don’t have to be an expert. You’re a constituent.']]]],
+['Sooner rather than later',[
+['someday','Take the trip'],
+['people','See the people you love'],
+['tryai','Try AI on something from your actual job'],
+['training','Rethink any plan that takes ten years to pay off'],
+['cushion','Save a few months of expenses']]]],
+note:'Don’t quit your job or cash out your retirement over this.'},
+{id:'protest',h:'<b>Protest</b> for a coordinated AI pause',
 links:[
-['https://pauseai.info/action','PauseAI: take action','More ideas, sorted by how much time you have.'],
-['https://act.controlai.org/','ControlAI: take action','Another campaign with tools for contacting lawmakers.'],
-['https://pauseai.info/counterarguments','Answers to common objections','“What about China?” and others, for when you talk to people.'],
-['https://ifanyonebuildsit.com/','If Anyone Builds It, Everyone Dies','The book-length case for stopping.']]}
+['https://callcongress.ai','callcongress.ai','Finds your representatives and gives you a script'],
+['https://callcalifornia.ai','callcalifornia.ai','The same, for California’s legislature'],
+['https://marchtofreeze.ai/','March to Freeze AI','San Francisco, March 13, 2027'],
+['https://ai-protests.com/','AI Protest Tracker','Other protests'],
+['https://donotaccept.ai/','Do not accept','Machine Intelligence Research Institute']],
+lists:[
+['This month',[
+['congress','Call Congress'],
+['california','If you’re in California, call your state legislators'],
+['tell','Tell three people what you think about AI']]],
+['This spring',[
+['march','Go to a march, and bring someone'],
+['meeting','Ask for a meeting at your representative’s local office']]]]}
 ];
 const KEY='preparingforai-v1',main=document.getElementById('main');
 let done={};try{done=JSON.parse(localStorage.getItem(KEY))||{}}catch{}
-main.innerHTML=S.map(s=>`<section id="${s.id}"><div class="wrap"><h2>${s.h}</h2><p class="intro">${s.intro}</p><p class="first"><b>If you do only one thing:</b> ${s.first}</p><p class="count"><i></i><span aria-live="polite"></span></p>
-<div class="lists">${s.lists.map(([h,sub,items])=>`<div><h3>${h}<small>${sub}</small></h3>${items.map(([id,t,d])=>`<label><input type="checkbox" id="c-${id}"${done[id]?' checked':''}><span><b>${t}</b><span>${d}</span></span></label>`).join('')}</div>`).join('')}</div>
-${s.note?`<p class="note">${s.note}</p>`:''}
-<div class="links"><h3>Good links</h3><ul>${s.links.map(([u,t,d])=>`<li><a href="${u}">${t}</a><span>${d}</span></li>`).join('')}</ul></div></div></section>`).join('');
-const count=()=>main.querySelectorAll('section').forEach(s=>{const n=s.querySelectorAll('input').length,k=s.querySelectorAll('input:checked').length;s.querySelector('.count i').style.setProperty('--w',100*k/n+'%');s.querySelector('.count span').textContent=k===n?`All ${n} done. Now help someone else with theirs.`:k?`${k} of ${n} done`:`${n} things to do, in any order`});
-const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(done))}catch{}count()};
-main.addEventListener('change',e=>{const id=e.target.id.slice(2);if(e.target.checked)done[id]=1;else delete done[id];save()});
-document.getElementById('reset').addEventListener('click',()=>{done={};main.querySelectorAll('input').forEach(i=>i.checked=false);save()});
-const out=document.getElementById('shared');
-document.getElementById('share').addEventListener('click',async()=>{const u='https://preparingforai.info';try{await navigator.clipboard.writeText(u);out.textContent='Copied'}catch{out.textContent=u}});
-count();
+main.innerHTML=S.map(s=>`<section id="${s.id}"><div class="wrap"><h2>${s.h}</h2><div class="cols"><ul class="res">${s.links.map(([u,t,d])=>`<li><a href="${u}">${t}</a><span>${d}</span></li>`).join('')}</ul><div>${s.lists.map(([h,items])=>`<div class="group"><h3>${h}</h3>${items.map(([id,t])=>`<label><input type="checkbox" id="c-${id}"${done[id]?' checked':''}><span>${t}</span></label>`).join('')}</div>`).join('')}${s.note?`<p class="note">${s.note}</p>`:''}</div></div></div></section>`).join('');
+main.addEventListener('change',e=>{const id=e.target.id.slice(2);if(e.target.checked)done[id]=1;else delete done[id];try{localStorage.setItem(KEY,JSON.stringify(done))}catch{}});
 if(location.hash)document.getElementById(location.hash.slice(1))?.scrollIntoView();
 }
 </script>
